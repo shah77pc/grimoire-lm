@@ -1,6 +1,6 @@
 # Grimoire
 
-I built Grimoire to compare byte-level next-token model variants in PyTorch. I implemented causal attention and a pure-PyTorch diagonal state-space mixer, each as either distinct blocks or a shared block run repeatedly with learned depth embeddings.
+Grimoire is a research experiment I started to compare byte-level next-token model variants in PyTorch. I implemented causal attention and a pure-PyTorch diagonal state-space mixer, each as either distinct blocks or a shared block run repeatedly with learned depth embeddings.
 
 ## Architecture
 
