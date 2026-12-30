@@ -40,6 +40,8 @@ I use `train.py` to accept the four variants above and write logs and checkpoint
 
 My smoke tests check a forward and backward pass with finite loss for each variant and verify that the looped model shares block parameters. Run them with `python -m pytest -q -p no:cacheprovider tests`.
 
+The two smoke tests use synthetic token tensors and do not require a corpus, checkpoint, or GPU. Both passed on CPU with Python 3.12.13, PyTorch 2.8.0+cpu, and pytest 9.2.0 in a clean checkout. These checks exercise implementation behavior, not trained model quality or comparative performance.
+
 ## Contents
 
 | Path | Purpose |
